@@ -2,10 +2,10 @@
 - [Overview](Overview)
 - Specifications
   - Sensory
-    - [Send Data](Specifications/Sensory/Send%20Data)
+    - [Send Data](Specifications/Sensory/Send-Data)
   - Administration
     - Register Sentinel
-    - [Send Status](Specifications/Administration/Send%20Status)
+    - [Send Status](Specifications/Administration/Send-Status)
     - Send Authorization
     - Get Configuration
 - Design

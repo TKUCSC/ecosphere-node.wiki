@@ -1,7 +1,7 @@
-# Requirements
+# Requirements & Specifications Overview
 
-- [Requirements](#requirements)
-	- [Requirements](#requirements-1)
+- [Requirements & Specifications Overview](#requirements--specifications-overview)
+	- [Requirements](#requirements)
 
 ## Requirements
 

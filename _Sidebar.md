@@ -1,6 +1,6 @@
 - [Home](Home)
-- [Requirements](Requirements)
-- [Specifications](Specifications)
+- [Overview](Overview)
+- Specifications
   - Sensory
     - [Send Data](Specifications/Sensory/Send%20Data)
   - Administration

@@ -17,8 +17,4 @@ Ecosphere Sentinel is a clustered environment monitoring software suite. The sof
   - The Node should be able to read data from sensors attached to the system & send them to it's registerd Sentinel.
 
 ## Getting Started
-
-- [Specifications](Specifications)
-- Design
-  - [API](API)
-  - [System](System)
+For getting started with development checkout the [specifications & design document overview](Overview)

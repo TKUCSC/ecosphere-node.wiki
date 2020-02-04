@@ -24,7 +24,7 @@ The system logs system errors to a local database.
 
 ## Basic Flow
 
-1. The Node record the time, date and erro type.
+1. The Node records the time and error type.
 2. The log is stored into a local database.
 
 ## Sub Flows
@@ -33,7 +33,7 @@ The system logs system errors to a local database.
 
 ## Post-conditions
 
-- An error w/ a time, date and type is logged into the local database.
+- An error w/ a time and type is logged into the local database.
 
 ## Exceptions
 

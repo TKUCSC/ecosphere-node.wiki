@@ -11,21 +11,24 @@
 
 ## Goal
 
-The system sends a http requst to the main server with the sensor data.
+The system sends a http request to the main server with a payload containing the sensor data.
 
 ## Satisfaction
 
-This satisfies the requirement of a node being able to send data sensor data to the main server.
+- [x] This satisfies the requirement of a node being able to read sensor data.
+- [x] This satisfies the requirement of a node being able to upload sensor data to a Sentinel.
 
 ## Pre-conditions
 
-- The Node is able to successfully read sensor data.
-- The node is configured with a Sentinel to upload data to.
+- The sensors are properly wired.
+- The Node is connected to the internet
+- The Node is configured with a live Sentinel.
 
 ## Basic Flow
 
-1. The Node reads & packaged the sensor data.
-2. The Node sends the sensor data to the Sentinel.
+1. The Node reads sensor data & sends it to the HTTP module.
+2. The HTTP module packages the senor data into a request.
+3. The HTTP module sends the request to the Sentinel.
 
 ## Sub Flows
 
@@ -38,14 +41,10 @@ This satisfies the requirement of a node being able to send data sensor data to 
 
 ## Exceptions
 
-
 **Alternate Flow:** Cannot read sensor data
-1. If at 1 in [Send Data](#basic-flow). The system was not able to read sensor data.
-2. The Node sends an error log to the Sentinel.
+1. If at 1 in [Send Data](#basic-flow). The system failed to read sensor data.
+2. The Node logs the time, date and the error type.
 
 **Alternate Flow:** No connection to server
-1. If at 2 in [Send Data](#basic-flow). The system was not able to connect to the Sentinel
-2. The Node logs the error locally.
-3. The Node attempts to send the Node data 2 more times.
-4. If the Node successfully sends the data to the Sentinel, the node sends the error log.
-5. If the Node is not able to connect, the Node cancels the request.
+1. If at 2 in [Send Data](#basic-flow). The system failed to connect to the Sentinel.
+2. The Node logs the time, date and the error type.

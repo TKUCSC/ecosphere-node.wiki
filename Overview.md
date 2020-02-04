@@ -11,6 +11,7 @@
     - [Send Data](Specifications/Sensory/Send-Data)
   - Administration
     - [Log Error](Specifications/Administration/Log-Error)
+    - [Send Error](Specifications/Administration/Send-Error)
 
 ## Design
 

@@ -22,17 +22,17 @@
 **payload:**
 ```json
 {
-	"time": string:Time,
-	"temp": number:int,
-	"pressure": number:int,
-	"humidity": number:int
+	"time": "string:Time",
+	"temp": "number:int",
+	"pressure": "number:int",
+	"humidity": "number:int"
 }
 ```
 **responce:**
 ```json
 {
-	"success": number:boolean,
-	"message": string
+	"success": "number:boolean",
+	"message": "string"
 }
 ```
 
@@ -45,8 +45,8 @@
 ```json
 [
 	{
-		"time": string:Time,
-		"type": number:int
+		"time": "string:Time",
+		"type": "number:int"
 	},
 	...
 ]
@@ -54,7 +54,7 @@
 **responce:**
 ```json
 {
-	"success": number:boolean,
-	"message": string
+	"success": "number:boolean",
+	"message": "string"
 }
 ```

@@ -1,14 +1,19 @@
-# Requirements & Specifications Overview
+# Overview
 
-- [Requirements & Specifications Overview](#requirements--specifications-overview)
+- [Overview](#overview)
 	- [Requirements](#requirements)
+	- [Design](#design)
 
 ## Requirements
 
-- Sensory
-  - [Send Data](Specifications/Sensory/Send%20Data)
-- Administration
-  - Register Sentinel
-  - [Send Status](Specifications/Administration/Send%20Status)
-  - Send Authorization
-  - Get Configuration
+- Specifications
+  - Sensory
+    - [Send Data](Specifications/Sensory/Send-Data)
+  - Administration
+    - [Log Error](Specifications/Administration/Log-Error)
+
+## Design
+
+- Design
+  - [API](API)
+  - [System](System)

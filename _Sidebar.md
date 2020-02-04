@@ -4,10 +4,7 @@
   - Sensory
     - [Send Data](Specifications/Sensory/Send-Data)
   - Administration
-    - Register Sentinel
-    - [Send Status](Specifications/Administration/Send-Status)
-    - Send Authorization
-    - Get Configuration
+    - [Log Error](Specifications/Administration/Log-Error)
 - Design
   - [API](API)
   - [System](System)

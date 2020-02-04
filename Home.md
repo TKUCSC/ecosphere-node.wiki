@@ -23,6 +23,7 @@ Ecosphere Sentinel is a clustered environment monitoring software suite. The sof
     - [ ] The Node should be able to be configured by a Sentinel holding a valid authorization key.
     - [x] The Node should log sensor errors.
     - [x] The Node should log network errors.
+    - [x] The Node should be able to send error logs.
   - Sensory
     - [x] The Node should be able to upload data from sensors.
     - [x] The Node should be able to read data from sensors.

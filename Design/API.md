@@ -1,14 +1,22 @@
 # API
 
 - [API](#api)
-	- [Sensory](#sensory)
-		- [Send Data](#send-data)
-	- [Administration](#administration)
-		- [Send Error](#send-error)
+	- [Incoming](#incoming)
+	- [Outgoing](#outgoing)
+		- [Sensory](#sensory)
+			- [Send Data](#send-data)
+		- [Administration](#administration)
+			- [Send Error](#send-error)
 
-## Sensory
+## Incoming
 
-### Send Data
+**TODO**
+
+## Outgoing
+
+### Sensory
+
+#### Send Data
 
 **target:** `$sentinel_url/api/log/data
 **payload:**
@@ -28,9 +36,9 @@
 }
 ```
 
-## Administration
+### Administration
 
-### Send Error
+#### Send Error
 
 **target:** `$sentinel_url/api/log/error
 **payload:**
